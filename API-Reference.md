@@ -1,7 +1,5 @@
 # API Reference
 
-Complete API documentation for the Wisp Framework.
-
 > **See also:** [[Architecture-Overview]] | [[Module-Development]] | [[Services-Documentation]]
 
 ## Quick Import Reference
