@@ -1,4 +1,4 @@
-# Framework Extensions Summary
+# Extensions Summary
 
 Quick reference guide for framework extensions and utilities.
 
